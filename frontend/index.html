@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Financial Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>💹 Smart Financial Hub</h1>
+  </header>
+
+  <nav>
+    <button onclick="showSection('dashboard')">Dashboard</button>
+    <button onclick="showSection('news')">Financial News</button>
+  </nav>
+
+  <main>
+    <section id="dashboard" class="active">
+      <h2>Market Overview</h2>
+      <div id="stats" class="stats"></div>
+    </section>
+
+    <section id="news">
+      <h2>Latest Financial News</h2>
+      <div id="news-container" class="news-grid">
+        <p>Loading news...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Smart Financial Hub | College Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
